@@ -80,6 +80,28 @@ The system executes zero-shot handovers across diverse container types, dynamic 
 
 <br>
 
+### Pre-Competition In-Lab Validation
+
+<div align="left">
+
+An extended dry-run session conducted before ICRA 2026 in the controlled lab conditions, testing the complete handover system on **21 distinct objects** with varying shapes, colors, transparency, and fillings. Tests included delicate glassware and box reorientation during handover. **No system parameters were changed throughout the session.**
+
+| Metric | Result |
+|:---|:---:|
+| Distinct objects tested | **21** |
+| Total handover attempts | **30** |
+| Successful handovers | **28** |
+| Failed handovers | **2** |
+| Overall success rate | **93.3%** |
+
+**Failure cases:**
+- **Spillage:** One attempt involving object 13.
+- **Premature user release:** One failed attempt during box reorientation (object 20).
+
+[Full in-lab testing recording (51 min)](https://drive.google.com/file/d/1SZtHEG8YAa_MgOyFgLl-nxexVKkoyZX8/view?usp=sharing)
+
+</div>
+
 ### Simulation & Setup
 <div align="center">
 
